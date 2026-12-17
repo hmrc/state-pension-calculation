@@ -18,7 +18,7 @@ import sbt.*
 
 object AppDependencies {
 
-  private val playBootstrapVersion = "10.9.0"
+  private val playBootstrapVersion = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %% "play-hmrc-api-play-30"     % "9.0.0",
